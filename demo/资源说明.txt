@@ -1,0 +1,2 @@
+# 说明：请将 airplane.bmp 文件一并提交到 demo 项目目录下。
+# 这样 demo.py 可以正常加载图片。
